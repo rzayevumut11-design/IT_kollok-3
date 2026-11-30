@@ -1,5 +1,5 @@
 
-GitHub layihəm: https://github.com/mehdislymnv/django-blog-imtahan
+GitHub layihəm: https://github.com/mehdislymnv/django-blog-imtahan https://github.com/ProgLinear/mini
 
 Bu layihə üzərində Django imtahanı verirəm. Sualı göndərəndə layihənin mövcud koduna uyğun həll et.
 
